@@ -16,7 +16,7 @@ candidate combinations before committing to a wet-lab protocol.
 - Predicts and evaluates restriction fragments for any of **14,040 offered
   enzyme combinations** (171 supported enzymes)
 - Reports fragment abundance, length distribution, and GC composition
-- Optional gene (GFF/GTF) and transposable element (RepeatMasker/EDTA/TETools) 
+- Optional gene (GFF) and transposable element (RepeatMasker/EDTA/TETools) 
   annotation overlap
 - Compares multiple enzyme combinations in a single run
 - Fully containerized (Docker or Apptainer formerly Singularity) for reproducible, 
@@ -298,7 +298,7 @@ enzymes and their names before constructing your own combinations.
 
 ```
 REQUIRED
---ref            <file>   Reference FASTA (.fa / .fasta / .fa.gz)
+--ref            <file>   Reference FASTA (.fa / .fasta / .fa.gz - bgzip)
 --workdir        <dir>    Working directory
 --parallel       <int>    Combinations processed in parallel per batch, don't use more threads than combinations
 --size           <range>  Fragment size window used in library, e.g. 200-400 (both inclusive)
