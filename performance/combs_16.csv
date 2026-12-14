@@ -1,0 +1,17 @@
+enzyme_a, enzyme_b
+PstI, HpaII
+SbfI, MspI
+SbfI, MseI
+ApeKI, MseI
+BamHI, MseI
+HindIII, MseI
+HindIII, NlaIII
+NheI, MboI
+NheI, MseI
+XbaI, MboI
+SpeI, MboI
+KpnI, MboI
+NcoI, MseI
+NcoI, MboI
+BglII, MseI
+ClaI, MboI
