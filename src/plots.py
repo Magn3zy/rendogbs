@@ -32,7 +32,7 @@ plt.rcParams.update({
     "axes.titlesize": 13,
     "axes.labelsize": 11,
     "xtick.labelsize": 12, 
-    "ytick.labelsize": 12, 
+    "ytick.labelsize": 13, 
 })
 
 def parse_args() -> argparse.Namespace:
