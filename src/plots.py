@@ -31,8 +31,8 @@ plt.rcParams.update({
     "font.family":    "DejaVu Sans",
     "axes.titlesize": 13,
     "axes.labelsize": 11,
-    "xtick.labelsize": 9,
-    "ytick.labelsize": 9,
+    "xtick.labelsize": 12, 
+    "ytick.labelsize": 12, 
 })
 
 def parse_args() -> argparse.Namespace:
